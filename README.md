@@ -6,7 +6,9 @@ The various projects are organized into folders, and each one of these folders e
 
 ## Licensing
 
-The gallery itself contains no explicit license.  Every time a project is contributed to the gallery, a license is specified.  The copyright holder is each individual contributor, and niether *CollageJS* nor its creator claim owning the projects as a whole.
+The gallery itself contains no explicit license.  Every time a project is contributed to the gallery, a license should accompany it.  The copyright holder is each individual contributor unless explicitly stated differently, and neither *CollageJS* nor its creator claim owning the projects as a whole.
+
+**Furthermore, they are provided as-is** and *CollageJS*, its creator or the individual contributors cannot be held accountable for potential damages or loss of revenue derived from the use of the code within the donated projects.
 
 In short:  This repository merely collects donated projects for whatever purpose their individual licenses specify, and for show & tell.
 
